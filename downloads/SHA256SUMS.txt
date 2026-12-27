@@ -1,0 +1,2 @@
+770c5f2e6b54ab40cf5f0784764aeb49c2038fddb21d52ab488468271bc0da81  DSHGo-Control-AllInOne-v0.4.0.zip
+88df93571c775acdc53e99a9b518e2eec395c3f0d5787fa64f6610cec141627a  DSHGo-Shizuku-v1.0.0.zip

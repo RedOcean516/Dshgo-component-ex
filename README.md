@@ -264,6 +264,4 @@ Android 桌面小组件只支持 `RemoteViews`，没有对组件背后壁纸做 
 
 - 伙伴小屋的像素美术来自 **DSH Go**；本组件只做桌面展示，不修改 DSH Go 本体。DSH Go 及其名称/美术版权归其原作者。
 
-- 本项目未声明独立开源许可证；转载或二次分发前请确认相关第三方许可与原作者的许可。
-
 <div align="center"><sub>Made with one 4×2 widget, two privilege backends, and no fake wallpaper blur.</sub></div>
